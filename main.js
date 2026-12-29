@@ -443,8 +443,13 @@ function displayTips(list) {
     document.getElementById("tipsList").innerHTML = text;
 }
 
+var lastIndex = -1;
 function displayMeal() {
-    var index = Math.floor(Math.random() * meals.length);
+    var index;
+    do {
+        index = Math.floor(Math.random() * meals.length);
+    } while (meals.length > 1 && index === lastIndex);
+    lastIndex = index;
     var meal = meals[index];
 
     var extendedAlert = document.getElementById("extendedAlert");
