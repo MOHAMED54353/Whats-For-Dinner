@@ -12,25 +12,32 @@
 </head>
 
 <body>
-    <nav class="navbar bg-white shadow-sm py-3">
-        <div class="container main-container">
-            <a class="navbar-brand d-flex align-items-center gap-2" href="#">
-                <span class="logo rounded-circle d-flex align-items-center justify-content-center text-white">
-                    <i class="fa-solid fa-utensils"></i>
-                </span>
-                <span>
-                    <span class="d-block fw-bold lh-sm fs-4">What's For Dinner</span>
-                    <small class="d-block text-secondary brand-sub">Your daily meal inspiration</small>
-                </span>
-            </a>
-            <div class="d-flex align-items-center gap-4 text-secondary">
+<nav class="navbar navbar-expand-lg bg-white shadow-sm py-3">
+    <div class="container main-container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+            <span class="logo rounded-circle d-flex align-items-center justify-content-center text-white">
+                <i class="fa-solid fa-utensils"></i>
+            </span>
+            <span>
+                <span class="d-block fw-bold lh-sm fs-4">What's For Dinner</span>
+                <small class="d-block text-secondary brand-sub">Your daily meal inspiration</small>
+            </span>
+        </a>
+        <button class="navbar-toggler shadow-none" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarContent">
+            <div class="d-flex align-items-center gap-4 text-secondary ms-auto mt-3 mt-lg-0">
                 <i class="fa-solid fa-bookmark fs-5"></i>
                 <i class="fa-solid fa-clock-rotate-left fs-5"></i>
                 <i class="fa-solid fa-gear fs-5"></i>
                 <img src="imgs/avatar-4.jpg" class="avatar rounded-circle object-fit-cover" alt="Profile">
             </div>
         </div>
-    </nav>
+    </div>
+</nav>
 
     <main class="container main-container py-4">
         <div class="card recipe-card border-0 shadow-lg rounded-4 overflow-hidden">
