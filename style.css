@@ -1,0 +1,177 @@
+:root {
+    --orange: #FF5C00;
+    --red: #fb2c36;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #fffbeb;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.main-container {
+    max-width: 90%;
+}
+
+.logo {
+    width: 44px;
+    height: 44px;
+    background: linear-gradient(135deg, var(--orange), var(--red));
+}
+
+.brand-sub {
+    font-size: 14px;
+}
+
+.avatar {
+    width: 36px;
+    height: 36px;
+    border: 2px solid #FF0000;
+}
+
+.image-side {
+    min-height: 420px;
+}
+
+.text-orange {
+    color: var(--orange);
+}
+
+.btn-icon {
+    width: 45px;
+    height: 45px;
+    background-color: #ffedd4;
+    color: #f54900;
+    border: 0;
+}
+
+.btn-icon:hover {
+    background-color: #FFD6A7;
+    color: #f54900;
+}
+
+.recipe-tabs .nav-link {
+    color: #6a7282;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 12px 8px;
+}
+
+.recipe-tabs .nav-link.active,
+.recipe-tabs .nav-link:hover {
+    color: #f54900;
+}
+
+.recipe-content {
+    min-height: 340px;
+    height: auto;
+    overflow: visible;
+    margin-bottom: 24px;
+}
+
+#instructionsTab {
+    max-height: 350px;
+    overflow-y: auto;
+    padding-right: 12px;
+    scrollbar-width: thin;
+    scrollbar-color: #fecaca transparent;
+}
+
+#instructionsTab::-webkit-scrollbar {
+    width: 6px;
+}
+
+#instructionsTab::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+#instructionsTab::-webkit-scrollbar-thumb {
+    background-color: #fecaca;
+    border-radius: 10px;
+}
+
+#instructionsTab::-webkit-scrollbar-thumb:hover {
+    background-color: #fca5a5;
+}
+
+.ingredients-box {
+    background-color: #fff7ed;
+}
+
+.number {
+    width: 25px;
+    height: 25px;
+    font-size: 12px;
+    background-color: var(--orange);
+}
+
+.step-number {
+    width: 45px;
+    height: 45px;
+    background-color: var(--orange);
+}
+
+.nutrition-icon {
+    width: 40px;
+    height: 40px;
+}
+
+.tip {
+    background-color: #fffbeb;
+    border-left: 3px solid orange;
+}
+
+.tip i {
+    color: var(--orange);
+}
+
+.btn-main {
+    background: linear-gradient(90deg, var(--orange), var(--red));
+    border: 0;
+    transition: all 0.3s ease;
+}
+
+.btn-main:hover {
+    transform: scale(1.05);
+}
+
+.extended-alert {
+    background-color: #fef2f2;
+    border-left: 4px solid #ff000d;
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin: 12px 0 24px;
+    color: #e20202;
+}
+
+.extended-alert .alert-icon {
+    color: #ef4444;
+}
+
+.extended-alert h6 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #991b1b;
+}
+
+.extended-alert p {
+    font-size: 14px;
+    color: #dc2626;
+    line-height: 1.5;
+}
+
+@media (min-width: 992px) {
+
+    .image-side,
+    .details-side {
+        min-height: 700px;
+    }
+
+    .recipe-content {
+        flex: 0 0 auto;
+        min-height: 340px;
+        height: auto;
+        overflow: visible;
+        margin-bottom: 24px;
+    }
+}
