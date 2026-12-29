@@ -3,6 +3,11 @@
     --red: #fb2c36;
 }
 
+::selection {
+    background-color: var(--orange);
+    color: #fff;
+}
+
 body {
     min-height: 100vh;
     background-color: #fffbeb;
